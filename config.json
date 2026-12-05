@@ -1,0 +1,17 @@
+{
+  "targets": [],
+  "discover_urls": ["https://www.tiktok.com/live"],
+  "discover_scrolls": 6,
+  "max_rooms": 3,
+  "room_ttl": 120,
+  "rediscover_every": 300,
+  "headless": true,
+  "min_coins": 0,
+  "only_openable": false,
+  "beep": true,
+  "output_dir": "output",
+  "telegram_bot_token": "8676806244:AAH3AFAyHARUuRTu160JLGmBvwfQfPCCBWI",
+  "telegram_chat_id": "1804489430",
+  "cookies": "",
+  "cookie_files": ["cookies.txt", "cookies.json"]
+}
